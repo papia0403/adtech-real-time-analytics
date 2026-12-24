@@ -4,7 +4,7 @@
 import csv
 import random
 
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 
@@ -115,3 +115,86 @@ CAMPAIGNS = [
     }
 ]
 
+# Reference Data Verification
+
+print("\n--- Reference Data Summary ---")
+
+print("Total Advertisers:", len(ADVERTISERS))
+print("Total Publishers:", len(PUBLISHERS))
+print("Total Campaigns:", len(CAMPAIGNS))
+print("Total Event Types:", len(EVENT_TYPES))
+
+
+# Advertising Event Generation
+
+def generate_ad_events():
+
+    events = []
+
+    start_time = datetime.now(timezone.utc) - timedelta(days=DATASET_DAYS)
+
+    for i in range(TOTAL_EVENTS):
+
+        campaign = random.choice(CAMPAIGNS)
+
+        advertiser_id = campaign["advertiser_id"]
+
+        publisher = random.choice(PUBLISHERS)
+
+        event_type = random.choices(
+            EVENT_TYPES,
+            weights=[85, 12, 3],
+            k=1
+        )[0]
+
+        event_timestamp = start_time + timedelta(
+            seconds=random.randint(
+                0,
+                DATASET_DAYS * 24 * 60 * 60
+            )
+        )
+
+        event = {
+            "event_id": f"EVT{i + 1:05d}",
+            "advertiser_id": advertiser_id,
+            "campaign_id": campaign["campaign_id"],
+            "publisher_id": publisher["publisher_id"],
+            "event_type": event_type,
+            "timestamp": event_timestamp.isoformat()
+        }
+
+        events.append(event)
+
+    return events
+
+
+# Generate Advertising Events
+
+ad_events = generate_ad_events()
+
+print("\n--- Advertising Event Generation ---")
+print("Total Generated Events:", len(ad_events))
+print("\nSample Events:")
+
+for event in ad_events[:3]:
+    print(event)
+
+# Export Advertising Events to CSV
+
+output_file = Path("data/raw/ad_events.csv")
+
+output_file.parent.mkdir(parents=True, exist_ok=True)
+
+with open(output_file, mode="w", newline="", encoding="utf-8") as file:
+
+    writer = csv.DictWriter(
+        file,
+        fieldnames=ad_events[0].keys()
+    )
+
+    writer.writeheader()
+    writer.writerows(ad_events)
+
+print("\n--- CSV Export Summary ---")
+print("File Saved:", output_file)
+print("Total Records Exported:", len(ad_events))
