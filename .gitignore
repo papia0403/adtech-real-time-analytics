@@ -18,6 +18,3 @@ venv/
 # Operating system
 Thumbs.db
 .DS_Store
-
-# Temporary files
-tempCodeRunnerFile.py

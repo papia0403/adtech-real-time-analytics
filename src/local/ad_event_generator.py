@@ -179,22 +179,3 @@ print("\nSample Events:")
 for event in ad_events[:3]:
     print(event)
 
-# Export Advertising Events to CSV
-
-output_file = Path("data/raw/ad_events.csv")
-
-output_file.parent.mkdir(parents=True, exist_ok=True)
-
-with open(output_file, mode="w", newline="", encoding="utf-8") as file:
-
-    writer = csv.DictWriter(
-        file,
-        fieldnames=ad_events[0].keys()
-    )
-
-    writer.writeheader()
-    writer.writerows(ad_events)
-
-print("\n--- CSV Export Summary ---")
-print("File Saved:", output_file)
-print("Total Records Exported:", len(ad_events))

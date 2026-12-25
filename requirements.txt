@@ -2,9 +2,10 @@ numpy
 pandas
 streamlit
 sqlalchemy
-psycopg[binary]
+psycopg2-binary
 python-dotenv
 plotly
 jupyter
 ipykernel
 pytest
+matplotlib
