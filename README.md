@@ -1,15 +1,13 @@
 # AdTech Real-Time Analytics Platform
 
 **An End-to-End Advertising Data Analytics Project | Python · PostgreSQL · SQL · Streamlit**
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.13-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.13-blue?logo=python\&logoColor=white)" alt="Python"/>
-&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql\&logoColor=white)" alt="PostgreSQL"/>
-&#x20; \<img src="[https://img.shields.io/badge/SQL-Analytics-orange?logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-Analytics-orange?logo=postgresql\&logoColor=white)" alt="SQL"/>
-&#x20; \<img src="[https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit\&logoColor=white)" alt="Streamlit"/>
-&#x20; \<img src="[https://img.shields.io/badge/Project-Version%201-success](https://img.shields.io/badge/Project-Version%201-success)" alt="Version 1"/>
-\</p>
-
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.13-blue?logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/SQL-Analytics-orange?logo=postgresql&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit&logoColor=white" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/Project-Version%201-success" alt="Version 1"/>
+</p>
 ## 1. Project Overview
 
 The **AdTech Real-Time Analytics Platform** is an end-to-end data analytics project designed to analyze digital advertising event data and evaluate advertising campaign performance.
@@ -39,9 +37,9 @@ The project aims to answer important advertising performance questions:
 
 ### Version 1 – Local Analytics Pipeline
 
-\<p align="center">
-&#x20; \<strong>CSV Dataset → Python Processing → PostgreSQL → SQL Analytics → Streamlit Dashboard\</strong>
-\</p>
+<p align="center">
+  <strong>CSV Dataset → Python Processing → PostgreSQL → SQL Analytics → Streamlit Dashboard</strong>
+</p>
 
 ```text
               Advertising Event Data
@@ -419,22 +417,24 @@ Author: Papia Khatun
 
 Connect with Me
 
-<p>
-<a href="https://www.linkedin.com/in/papia-khatun/">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="35" height="35" alt="LinkedIn"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://www.instagram.com/_papiakhatun/">
-<img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" width="35" height="35" alt="Instagram"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://github.com/papia0403/adtech-real-time-analytics">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="35" height="35" alt="GitHub"/>
-</a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/papia-khatun/">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="35" height="35" alt="LinkedIn"/>
+  </a>
+  <a href="https://www.instagram.com/_papiakhatun/">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" width="35" height="35" alt="Instagram"/>
+  </a>
+  <a href="https://github.com/papia0403/adtech-real-time-analytics">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="35" height="35" alt="GitHub"/>
+  </a>
 </p>
 
 Portfolio: papiakhatun.vercel.app
 
 ---
 
-\<p align="center">   \<strong>Built with Python, PostgreSQL, SQL, and Streamlit.\</strong>   \<br/>   Turning advertising event data into actionable insights. \</p>
+<p align="center">
+  <strong>Built with Python, PostgreSQL, SQL, and Streamlit.</strong>
+  <br/>
+  Turning advertising event data into actionable insights.
+</p>
