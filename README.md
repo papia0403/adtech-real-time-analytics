@@ -415,26 +415,27 @@ Project: AdTech Real-Time Analytics Platform
 Current Implementation: Version 1 – Local Analytics Pipeline
 Author: Papia Khatun
 
-Connect with Me
+<hr/>
+
+<h3 align="center">🌐 Connect With Me</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/papia-khatun/">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="35" height="35" alt="LinkedIn"/>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="32" height="32" alt="LinkedIn"/>
   </a>
   <a href="https://www.instagram.com/_papiakhatun/">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" width="35" height="35" alt="Instagram"/>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" width="32" height="32" alt="Instagram"/>
   </a>
-  <a href="https://github.com/papia0403/adtech-real-time-analytics">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="35" height="35" alt="GitHub"/>
+  <a href="https://github.com/papia0403">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="32" height="32" alt="GitHub"/>
+  </a>
+  <a href="https://papiakhatun.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
 </p>
 
-Portfolio: papiakhatun.vercel.app
-
----
-
 <p align="center">
-  <strong>Built with Python, PostgreSQL, SQL, and Streamlit.</strong>
+  <strong>Built with Python, PostgreSQL, SQL & Streamlit</strong>
   <br/>
-  Turning advertising event data into actionable insights.
+  <em>Turning advertising data into meaningful insights.</em>
 </p>
