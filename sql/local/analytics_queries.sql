@@ -14,12 +14,12 @@ CREATE TABLE ad_events (
     event_timestamp TIMESTAMPTZ NOT NULL
 );
 
--- Q1. What is the total number of advertising events stored in the database?
+-- Q1. What is the total number of advertising events stored in the database ?
 
 SELECT COUNT(*) AS total_records
 FROM ad_events;
 
--- Q2. What is the distribution of impressions, clicks, and conversions?
+-- Q2. What is the distribution of impressions, clicks, and conversions ?
 
 SELECT
     event_type,
@@ -28,7 +28,7 @@ FROM ad_events
 GROUP BY event_type
 ORDER BY total_events DESC;
 
--- Q3. How many unique advertising campaigns appear for each advertiser in the dataset?
+-- Q3. How many unique advertising campaigns appear for each advertiser in the dataset ?
 SELECT
     advertiser_id,
     COUNT(DISTINCT campaign_id) AS total_unique_campaigns
@@ -36,7 +36,7 @@ FROM ad_events
 GROUP BY advertiser_id
 ORDER BY total_unique_campaigns DESC;
 
--- Q4. Which are the top 10 advertising campaigns generating the highest number of conversions?
+-- Q4. Which are the top 10 advertising campaigns generating the highest number of conversions ?
 SELECT
     campaign_id,
     COUNT(*) AS total_conversions
@@ -46,7 +46,7 @@ GROUP BY campaign_id
 ORDER BY total_conversions DESC
 LIMIT 10;
 
--- Q5. What are the overall advertising KPIs, including CTR and Click-to-Conversion Rate?
+-- Q5. What are the overall advertising KPIs, including CTR and Click-to-Conversion Rate ?
 
 SELECT
     COUNT(*) FILTER (
@@ -87,7 +87,7 @@ SELECT
 
 FROM ad_events;
 
--- Q6. Which advertising campaign generates the highest number of impressions, clicks, and conversions?
+-- Q6. Which advertising campaign generates the highest number of impressions, clicks, and conversions ?
 WITH campaign_stats AS (
     SELECT
         campaign_id,
@@ -111,7 +111,7 @@ WHERE impression_rank = 1
    OR click_rank = 1
    OR conversion_rank = 1;
    
--- Q7. Which publisher generates the highest number of impressions, clicks, and conversions?
+-- Q7. Which publisher generates the highest number of impressions, clicks, and conversions ?
 WITH publisher_stats AS (
     SELECT
         publisher_id,
@@ -154,7 +154,7 @@ SELECT
 FROM daily_stats
 ORDER BY event_date;
 
--- Q9. Hourly Performance Analysis
+-- Q9. Hourly Advertising Performance Analysis
 
 SELECT
     EXTRACT(HOUR FROM event_timestamp) AS event_hour,
@@ -182,6 +182,7 @@ GROUP BY EXTRACT(HOUR FROM event_timestamp)
 ORDER BY event_hour;
 
 -- Q10. Publisher Performance Efficiency Analysis
+
 WITH publisher_stats AS (
     SELECT
         publisher_id,
